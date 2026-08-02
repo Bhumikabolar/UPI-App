@@ -1,6 +1,6 @@
 # UPI Payment System (Java Swing)
 
-This is a Java-based UPI Payment System with a graphical user interface (GUI) built using Swing.
+This is a Java-based UPI Payment System with a graphical user interface (GUI) built using Swing
 
 ## Features
 - UPI ID Verification
